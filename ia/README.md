@@ -6,15 +6,17 @@
 
 Bem-vindo à página do **Agente de IA Católico**. Este projeto é o resultado da união entre estudos avançados em **Inteligência Artificial e Machine Learning** e o profundo desejo de fornecer ferramentas tecnológicas que auxiliem na vivência da fé católica.
 
+> **📢 Atualização Importante:** O Google atualizou a plataforma, descontinuou os antigos *Gems* e introduziu o recurso de **Habilidades (*Skills*)**. Agora você pode copiar esta habilidade diretamente e adicioná-la ao seu próprio Gemini!
+
 ---
 
 ## 🎯 Objetivo do Projeto
 
-O agente foi desenvolvido e instruído com prompts e contextos específicos para atuar como um assistente seguro para a sua vida de oração. Seus objetivos principais são:
+A habilidade foi desenvolvida e instruída com prompts e contextos específicos para atuar como um assistente seguro para a sua vida de oração. Seus objetivos principais são:
 
-* **Ferramenta de Auto-orientação:** Servir como um apoio constante para auto-ajuda espiritual e direcionamento no dia a dia.
-* **Reflexão e Discernimento:** Auxiliar na meditação pessoal e no difícil, mas necessário, discernimento de vida e vocação.
-* **Rotina Devocional:** Ajudar na organização e manutenção da disciplina nos estudos e na vida de oração diária.
+- **Ferramenta de Auto-orientação:** Servir como um apoio constante para auto-ajuda espiritual e direcionamento no dia a dia.
+- **Reflexão e Discernimento:** Auxiliar na meditação pessoal e no difícil, mas necessário, discernimento de vida e vocação.
+- **Rotina Devocional:** Ajudar na organização e manutenção da disciplina nos estudos e na vida de oração diária.
 ---
 ![image_ia.jpeg](image_ia.jpeg)
 
@@ -32,26 +34,26 @@ Para garantir que a Inteligência Artificial não crie respostas fora do escopo 
 6. 🏛️ **Catecismo Romano** *(Concílio de Trento)*
 7. 🇻🇦 **Catecismo de São Pio X**
 
-> **Nota Técnica:** O agente utiliza Processamento de Linguagem Natural (NLP) para cruzar as dúvidas e reflexões do usuário *exclusivamente* com os princípios contidos nestas obras, garantindo respostas ortodoxas, seguras e pastoralmente úteis.
+> **Nota Técnica:** A habilidade utiliza Processamento de Linguagem Natural (NLP) para cruzar as dúvidas e reflexões do usuário *exclusivamente* com os princípios contidos nestas obras, garantindo respostas ortodoxas, seguras e pastoralmente úteis.
 
 ---
 
 ## 🚀 Como Acessar e Utilizar
 
-O agente é gratuito e já está pronto para uso. Para interagir com ele, basta ter uma conta Google e acessar o link abaixo:
+O recurso é gratuito e já está pronto para uso. Com a mudança dos antigos *Gems* para **Habilidades**, basta ter uma conta Google, acessar o link abaixo, **copiar a habilidade e incluí-la no seu Gemini**:
 
-👉 **[Acessar o Agente de IA Católico (Google Gemini)](https://gemini.google.com/gem/1uJQk1JxCpspyfYAD-NpnsbeEUCUXlQKl?usp=sharing)**
+👉 **[Copiar a Habilidade do Agente de IA Católico (Google Gemini)](https://gemini.google.com/customize/skills/d/1uJQk1JxCpspyfYAD-NpnsbeEUCUXlQKl?usp=sharing)**
 
 ### 💡 Sugestões de uso:
-* *"Como posso organizar minha rotina de orações matinais segundo São Pio X?"*
-* *"Me ajude a fazer um exame de consciência baseado nos Exercícios de Santo Inácio."*
-* *"Qual a orientação do Catecismo Romano sobre a virtude da paciência?"*
+- *"Como posso organizar minha rotina de orações matinais segundo São Pio X?"*
+- *"Me ajude a fazer um exame de consciência baseado nos Exercícios de Santo Inácio."*
+- *"Qual a orientação do Catecismo Romano sobre a virtude da paciência?"*
 
 ---
 
 ## 🤝 Contribua e Dê seu Feedback
 
-Como este é um projeto em contínua evolução na área de IA, seu feedback é fundamental. Sinta-se à vontade para testar, explorar os limites do agente e relatar sua experiência. 
+Como este é um projeto em contínua evolução na área de IA, seu feedback é fundamental. Sinta-se à vontade para testar, explorar os limites da habilidade e relatar sua experiência. 
 
 Se este projeto ajudou na sua vida espiritual, compartilhe com sua paróquia, grupo de jovens ou amigos!
 
